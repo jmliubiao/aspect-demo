@@ -1,0 +1,67 @@
+server:
+  port: 8089
+  tomcat:
+    max-threads: 200            # Tomcat最大线程数
+    min-spare-threads: 20       # 最小空闲线程
+spring:
+  application:
+    name: aspect-demo
+  main:
+    allow-bean-definition-overriding: true
+    allow-circular-references: true
+  mvc:
+    servlet:
+      path: /api
+  # MySQL数据库配置
+  datasource:
+    url: jdbc:mysql://localhost:3306/test?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true&useServerPrepStubs=false
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: 123456
+
+    # HikariCP连接池配置
+    hikari:
+      # 连接池配置
+      pool-name: MySQL-HikariCP
+      maximum-pool-size: 20                    # 连接池最大连接数（关键配置）
+      minimum-idle: 5                         # 最小空闲连接数
+
+      # 超时配置
+      connection-timeout: 10000                # 获取连接超时时间30秒
+      validation-timeout: 5000                 # 验证超时5秒
+      idle-timeout: 600000                     # 空闲连接超时10分钟
+      max-lifetime: 1800000                    # 连接最大生命周期30分钟
+
+      # 连接测试配置
+      connection-test-query: SELECT 1          # 连接测试查询
+      leak-detection-threshold: 60000          # 连接泄漏检测阈值60秒
+
+      # 性能优化配置
+      data-source-properties:
+        cachePrepStmts: true                   # 缓存预编译语句
+        prepStmtCacheSize: 250                 # 预编译缓存大小
+        prepStmtCacheSqlLimit: 2048            # 预编译SQL长度限制
+        useServerPrepStmts: true               # 使用服务器端预编译
+        useLocalSessionState: true             # 使用本地会话状态
+        rewriteBatchedStatements: true         # 重写批量语句
+        cacheResultSetMetadata: true           # 缓存结果集元数据
+        cacheServerConfiguration: true         # 缓存服务器配置
+        elideSetAutoCommits: true              # 忽略setAutoCommit调用
+        maintainTimeStats: false               # 关闭时间统计（减少开销）
+
+  # MyBatis配置（可选）
+  mybatis:
+    mapper-locations: classpath:mapper/*.xml
+    configuration:
+      map-underscore-to-camel-case: true
+      log-impl: org.apache.ibatis.logging.stdout.StdOutImpl  # 打印SQL日志
+
+logging:
+  level:
+    com.mysql.cj: DEBUG                    # MySQL驱动日志
+    com.mysql.cj.jdbc: DEBUG               # JDBC层日志
+    com.mysql.cj.jdbc.resultset: DEBUG     # 结果集日志
+    com.mysql.cj.jdbc.statement: DEBUG     # 语句执行日志
+    com.mysql.cj.protocol: TRACE           # 协议层日志（最详细）
+    org.springframework.boot.autoconfigure: error
+    org.example: debug

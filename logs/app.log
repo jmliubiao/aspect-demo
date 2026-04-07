@@ -1,0 +1,4704 @@
+2026-04-07 16:28:55.599
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1274448 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 16:28:55.602
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 16:28:55.602
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 16:28:56.013
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 16:28:56.023
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 4 ms. Found 0 JPA repository interfaces.
+2026-04-07 16:28:56.084
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 16:28:56.539
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 16:28:56.544
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:28:56.546
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 16:28:56.546
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 16:28:56.604
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 16:28:56.605
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 974 ms
+2026-04-07 16:28:56.729
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 16:28:56.881
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 16:28:56.928
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 16:28:56.997
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 16:28:57.167
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 16:28:57.252
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 16:28:57.349
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 16:28:57.354
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:28:57.372
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 16:28:57.771
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:28:57.800
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 16:28:57.812
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.566 seconds (JVM running for 2.791)
+2026-04-07 16:30:30.469
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 16:30:30.469
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 16:30:30.470
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 1 ms
+2026-04-07 16:30:30.546
+                [http-nio-8089-exec-1]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 23ms
+2026-04-07 16:30:30.547
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - []
+2026-04-07 16:32:26.043
+                [http-nio-8089-exec-5]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 6ms
+2026-04-07 16:32:26.044
+                [http-nio-8089-exec-5]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - []
+2026-04-07 16:32:32.478
+                [http-nio-8089-exec-6]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 3ms
+2026-04-07 16:32:32.478
+                [http-nio-8089-exec-6]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - []
+2026-04-07 16:33:25.615
+                [http-nio-8089-exec-7]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 3ms
+2026-04-07 16:33:25.616
+                [http-nio-8089-exec-7]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 16:33:27.638
+                [http-nio-8089-exec-9]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 2ms
+2026-04-07 16:33:27.638
+                [http-nio-8089-exec-9]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 16:37:05.119
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:37:05.120
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 16:37:05.122
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 16:37:09.389
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1283884 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 16:37:09.391
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 16:37:09.391
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 16:37:09.828
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 16:37:09.839
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
+2026-04-07 16:37:09.907
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 16:37:10.373
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 16:37:10.379
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:37:10.380
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 16:37:10.380
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 16:37:10.451
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 16:37:10.451
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 1028 ms
+2026-04-07 16:37:10.575
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - HikariPool-1 - Starting...
+2026-04-07 16:37:10.703
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - HikariPool-1 - Start completed.
+2026-04-07 16:37:10.737
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 16:37:10.780
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 16:37:10.911
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 16:37:10.992
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 16:37:11.133
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 16:37:11.141
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:37:11.181
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 16:37:11.583
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:37:11.609
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 16:37:11.622
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.619 seconds (JVM running for 3.172)
+2026-04-07 16:37:16.167
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 16:37:16.167
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 16:37:16.168
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 1 ms
+2026-04-07 16:39:09.591
+                [HikariPool-1 housekeeper]
+                WARN 
+                com.zaxxer.hikari.pool.HikariPool
+                [traceId=]
+                - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m58s786ms690µs300ns).
+2026-04-07 16:39:09.602
+                [http-nio-8089-exec-1]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 108860ms
+2026-04-07 16:39:09.602
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - []
+2026-04-07 16:39:09.640
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:39:09.642
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - HikariPool-1 - Shutdown initiated...
+2026-04-07 16:39:14.419
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1283296 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 16:39:14.421
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 16:39:14.422
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 16:39:14.827
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 16:39:14.839
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
+2026-04-07 16:39:14.895
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 16:39:15.356
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 16:39:15.360
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:39:15.362
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 16:39:15.362
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 16:39:15.426
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 16:39:15.426
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 972 ms
+2026-04-07 16:39:15.548
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - HikariPool-1 - Starting...
+2026-04-07 16:39:15.685
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - HikariPool-1 - Start completed.
+2026-04-07 16:39:15.717
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 16:39:15.753
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 16:39:15.880
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 16:39:15.967
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 16:39:16.086
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 16:39:16.093
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:39:16.124
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 16:39:16.510
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:39:16.530
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 16:39:16.539
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.477 seconds (JVM running for 2.788)
+2026-04-07 16:39:24.072
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 16:39:24.072
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 16:39:24.073
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 1 ms
+2026-04-07 16:39:45.769
+                [http-nio-8089-exec-1]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 16298ms
+2026-04-07 16:39:45.769
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - []
+2026-04-07 16:39:56.601
+                [http-nio-8089-exec-5]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 5ms
+2026-04-07 16:40:08.096
+                [http-nio-8089-exec-5]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - []
+2026-04-07 16:40:08.135
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:40:08.136
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - HikariPool-1 - Shutdown initiated...
+2026-04-07 16:41:59.039
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1282376 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 16:41:59.040
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 16:41:59.041
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 16:41:59.438
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 16:41:59.449
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 4 ms. Found 0 JPA repository interfaces.
+2026-04-07 16:41:59.507
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 16:41:59.930
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 16:41:59.938
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:41:59.940
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 16:41:59.940
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 16:42:00.016
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 16:42:00.016
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 940 ms
+2026-04-07 16:42:00.147
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 16:42:00.286
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 16:42:00.322
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 16:42:00.364
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 16:42:00.479
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 16:42:00.558
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 16:42:00.683
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 16:42:00.691
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:42:00.722
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 16:42:01.096
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:42:01.114
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 16:42:01.122
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.481 seconds (JVM running for 2.766)
+2026-04-07 16:42:05.072
+                [http-nio-8089-exec-2]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 16:42:05.073
+                [http-nio-8089-exec-2]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 16:42:05.073
+                [http-nio-8089-exec-2]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 0 ms
+2026-04-07 16:42:12.640
+                [http-nio-8089-exec-2]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 5194ms
+2026-04-07 16:42:12.641
+                [http-nio-8089-exec-2]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 16:43:29.016
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:43:29.018
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 16:43:29.019
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 16:43:32.153
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1277784 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 16:43:32.155
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 16:43:32.156
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 16:43:32.575
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 16:43:32.588
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
+2026-04-07 16:43:32.658
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 16:43:33.121
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 16:43:33.126
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:43:33.128
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 16:43:33.128
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 16:43:33.199
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 16:43:33.200
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 1009 ms
+2026-04-07 16:43:33.353
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 16:43:33.476
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 16:43:33.509
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 16:43:33.543
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 16:43:33.656
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 16:43:33.732
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 16:43:33.865
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 16:43:33.873
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:43:33.902
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 16:43:34.414
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:43:34.441
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 16:43:34.451
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.678 seconds (JVM running for 2.978)
+2026-04-07 16:43:36.546
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 16:43:36.546
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 16:43:36.547
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 1 ms
+2026-04-07 16:43:39.123
+                [http-nio-8089-exec-1]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 15ms
+2026-04-07 16:43:39.124
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 16:43:58.643
+                [http-nio-8089-exec-2]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 2233ms
+2026-04-07 16:43:58.643
+                [http-nio-8089-exec-2]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 16:44:12.415
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:44:12.416
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 16:44:12.419
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 16:44:41.140
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1281228 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 16:44:41.142
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 16:44:41.142
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 16:44:41.534
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 16:44:41.548
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
+2026-04-07 16:44:41.615
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 16:44:42.139
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 16:44:42.145
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:44:42.147
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 16:44:42.147
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 16:44:42.221
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 16:44:42.221
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 1044 ms
+2026-04-07 16:44:42.376
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 16:44:42.535
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 16:44:42.574
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 16:44:42.611
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 16:44:42.727
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 16:44:42.808
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 16:44:42.948
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 16:44:42.955
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:44:42.986
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 16:44:43.391
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:44:43.408
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 16:44:43.415
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.638 seconds (JVM running for 2.917)
+2026-04-07 16:44:44.798
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 16:44:44.798
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 16:44:44.799
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 1 ms
+2026-04-07 16:44:56.098
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 16:45:39.408
+                [http-nio-8089-exec-5]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 16:48:13.595
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:48:13.597
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 16:48:13.603
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 16:51:23.252
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1281992 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 16:51:23.254
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 16:51:23.254
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 16:51:23.760
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 16:51:23.781
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 8 ms. Found 0 JPA repository interfaces.
+2026-04-07 16:51:23.852
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 16:51:24.400
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 16:51:24.406
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:51:24.408
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 16:51:24.408
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 16:51:24.487
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 16:51:24.487
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 1195 ms
+2026-04-07 16:51:24.631
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 16:51:24.777
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 16:51:24.814
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 16:51:24.873
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 16:51:25.022
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 16:51:25.136
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 16:51:25.281
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 16:51:25.288
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:51:25.324
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 16:51:25.757
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:51:25.775
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 16:51:25.783
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.94 seconds (JVM running for 3.251)
+2026-04-07 16:51:27.917
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 16:51:27.917
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 16:51:27.918
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 1 ms
+2026-04-07 16:51:31.541
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 16:52:46.502
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:52:46.503
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 16:52:46.506
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 16:52:50.821
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1255472 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 16:52:50.823
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 16:52:50.823
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 16:52:51.237
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 16:52:51.250
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 6 ms. Found 0 JPA repository interfaces.
+2026-04-07 16:52:51.302
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 16:52:51.728
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 16:52:51.735
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:52:51.736
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 16:52:51.737
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 16:52:51.806
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 16:52:51.807
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 947 ms
+2026-04-07 16:52:51.929
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 16:52:52.055
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 16:52:52.093
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 16:52:52.139
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 16:52:52.263
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 16:52:52.363
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 16:52:52.503
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 16:52:52.509
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:52:52.542
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 16:52:52.883
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:52:52.898
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 16:52:52.905
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.478 seconds (JVM running for 2.792)
+2026-04-07 16:52:54.816
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 16:52:54.816
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 16:52:54.817
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 1 ms
+2026-04-07 16:52:57.036
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 16:52:58.375
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:52:58.376
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 16:52:58.380
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 16:55:14.820
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1279604 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 16:55:14.822
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 16:55:14.822
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 16:55:15.313
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 16:55:15.327
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
+2026-04-07 16:55:15.392
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 16:55:15.952
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 16:55:15.960
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:55:15.962
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 16:55:15.963
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 16:55:16.041
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 16:55:16.041
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 1178 ms
+2026-04-07 16:55:16.199
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 16:55:16.348
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 16:55:16.392
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 16:55:16.443
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 16:55:16.581
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 16:55:16.686
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 16:55:16.819
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 16:55:16.826
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:55:16.857
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 16:55:17.222
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:55:17.238
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 16:55:17.245
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.849 seconds (JVM running for 3.223)
+2026-04-07 16:55:19.409
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 16:55:19.409
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 16:55:19.410
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 1 ms
+2026-04-07 16:55:21.603
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 16:55:24.449
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:55:24.450
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 16:55:24.454
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 16:55:55.622
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1283444 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 16:55:55.624
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 16:55:55.624
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 16:55:56.020
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 16:55:56.030
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 4 ms. Found 0 JPA repository interfaces.
+2026-04-07 16:55:56.085
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 16:55:56.527
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 16:55:56.532
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:55:56.534
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 16:55:56.534
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 16:55:56.622
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 16:55:56.622
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 967 ms
+2026-04-07 16:55:56.733
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 16:55:56.845
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 16:55:56.874
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 16:55:56.906
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 16:55:57.042
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 16:55:57.121
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 16:55:57.226
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 16:55:57.234
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 16:55:57.280
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 16:55:57.611
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 16:55:57.627
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 16:55:57.634
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.385 seconds (JVM running for 2.698)
+2026-04-07 16:55:59.179
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 16:55:59.179
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 16:55:59.180
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 1 ms
+2026-04-07 16:56:01.465
+                [http-nio-8089-exec-1]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 2224ms
+2026-04-07 16:56:01.466
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 17:06:27.267
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 17:06:27.280
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 17:06:27.284
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 17:06:30.415
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1284056 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 17:06:30.416
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 17:06:30.417
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 17:06:30.814
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 17:06:30.827
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
+2026-04-07 17:06:30.892
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 17:06:31.384
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 17:06:31.391
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 17:06:31.393
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 17:06:31.393
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 17:06:31.470
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 17:06:31.470
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 1022 ms
+2026-04-07 17:06:31.602
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 17:06:31.762
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 17:06:31.811
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 17:06:31.888
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 17:06:32.009
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 17:06:32.098
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 17:06:32.221
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 17:06:32.227
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 17:06:32.255
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 17:06:32.554
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 17:06:32.570
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 17:06:32.576
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.557 seconds (JVM running for 2.891)
+2026-04-07 17:06:32.681
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 17:06:32.681
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 17:06:32.682
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 1 ms
+2026-04-07 17:06:32.766
+                [http-nio-8089-exec-1]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 16ms
+2026-04-07 17:06:32.767
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 17:06:40.625
+                [http-nio-8089-exec-4]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 2636ms
+2026-04-07 17:06:40.625
+                [http-nio-8089-exec-4]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 17:06:52.967
+                [http-nio-8089-exec-3]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 6596ms
+2026-04-07 17:06:52.967
+                [http-nio-8089-exec-3]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 17:07:13.174
+                [http-nio-8089-exec-2]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 1796ms
+2026-04-07 17:07:13.174
+                [http-nio-8089-exec-2]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 17:07:30.466
+                [http-nio-8089-exec-5]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 2489ms
+2026-04-07 17:07:30.466
+                [http-nio-8089-exec-5]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 17:08:36.697
+                [http-nio-8089-exec-7]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 36818ms
+2026-04-07 17:08:42.416
+                [http-nio-8089-exec-7]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 17:08:55.677
+                [http-nio-8089-exec-9]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 1894ms
+2026-04-07 17:08:55.677
+                [http-nio-8089-exec-9]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=4, username='user4'}, MyUser{id=5, username='user5'}]
+2026-04-07 17:09:36.510
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 17:09:36.511
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 17:09:36.513
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 17:09:38.242
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1268780 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 17:09:38.244
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 17:09:38.244
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 17:09:38.650
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 17:09:38.662
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
+2026-04-07 17:09:38.721
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 17:09:39.250
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 17:09:39.256
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 17:09:39.258
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 17:09:39.258
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 17:09:39.331
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 17:09:39.333
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 1058 ms
+2026-04-07 17:09:39.442
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 17:09:39.570
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 17:09:39.619
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 17:09:39.660
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 17:09:39.794
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 17:09:39.891
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 17:09:40.034
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 17:09:40.041
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 17:09:40.074
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 17:09:40.409
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 17:09:40.424
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 17:09:40.431
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.578 seconds (JVM running for 2.899)
+2026-04-07 17:09:42.042
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 17:09:42.042
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 17:09:42.043
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 1 ms
+2026-04-07 17:09:45.632
+                [http-nio-8089-exec-1]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 3533ms
+2026-04-07 17:09:45.633
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 17:10:12.720
+                [http-nio-8089-exec-4]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 3318ms
+2026-04-07 17:10:12.721
+                [http-nio-8089-exec-4]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 17:10:22.186
+                [http-nio-8089-exec-3]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 7416ms
+2026-04-07 17:10:22.186
+                [http-nio-8089-exec-3]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 17:10:37.143
+                [http-nio-8089-exec-5]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 13565ms
+2026-04-07 17:10:37.144
+                [http-nio-8089-exec-5]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 17:11:20.035
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 17:11:20.036
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 17:11:20.037
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 17:11:23.116
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1284524 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 17:11:23.118
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 17:11:23.118
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 17:11:23.509
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 17:11:23.519
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 4 ms. Found 0 JPA repository interfaces.
+2026-04-07 17:11:23.582
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 17:11:24.007
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 17:11:24.013
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 17:11:24.014
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 17:11:24.014
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 17:11:24.085
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 17:11:24.085
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 933 ms
+2026-04-07 17:11:24.211
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 17:11:24.338
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 17:11:24.374
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 17:11:24.408
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 17:11:24.509
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 17:11:24.583
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 17:11:24.695
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 17:11:24.701
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 17:11:24.730
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 17:11:25.018
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 17:11:25.032
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 17:11:25.040
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.281 seconds (JVM running for 2.563)
+2026-04-07 17:11:27.731
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 17:11:27.731
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 17:11:27.732
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 0 ms
+2026-04-07 17:11:27.813
+                [http-nio-8089-exec-1]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 18ms
+2026-04-07 17:11:27.813
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 17:11:48.770
+                [http-nio-8089-exec-2]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 3495ms
+2026-04-07 17:11:48.771
+                [http-nio-8089-exec-2]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 17:12:01.188
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 17:12:01.189
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 17:12:01.191
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 17:12:30.742
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1285200 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 17:12:30.744
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 17:12:30.745
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 17:12:31.149
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 17:12:31.160
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 4 ms. Found 0 JPA repository interfaces.
+2026-04-07 17:12:31.227
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 17:12:31.647
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 17:12:31.654
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 17:12:31.656
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 17:12:31.656
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 17:12:31.728
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 17:12:31.728
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 949 ms
+2026-04-07 17:12:31.838
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 17:12:31.961
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 17:12:31.992
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 17:12:32.045
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 17:12:32.159
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 17:12:32.239
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 17:12:32.375
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 17:12:32.384
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 17:12:32.413
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 17:12:32.817
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 17:12:32.834
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 17:12:32.843
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.461 seconds (JVM running for 2.757)
+2026-04-07 17:12:37.244
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 17:12:37.244
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 17:12:37.245
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 1 ms
+2026-04-07 17:12:37.316
+                [http-nio-8089-exec-1]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 12ms
+2026-04-07 17:12:37.316
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 17:12:49.852
+                [http-nio-8089-exec-2]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 1ms
+2026-04-07 17:12:49.853
+                [http-nio-8089-exec-2]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 17:12:52.284
+                [http-nio-8089-exec-3]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 2ms
+2026-04-07 17:12:52.284
+                [http-nio-8089-exec-3]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 17:12:55.724
+                [http-nio-8089-exec-4]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 2ms
+2026-04-07 17:12:55.724
+                [http-nio-8089-exec-4]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 17:12:56.844
+                [http-nio-8089-exec-5]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 1ms
+2026-04-07 17:12:56.845
+                [http-nio-8089-exec-5]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 17:12:57.459
+                [http-nio-8089-exec-6]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 1ms
+2026-04-07 17:12:57.460
+                [http-nio-8089-exec-6]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 17:13:09.915
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 17:13:09.916
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 17:13:09.921
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 18:10:41.851
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1285500 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 18:10:41.853
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 18:10:41.854
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 18:10:42.292
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 18:10:42.303
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 4 ms. Found 0 JPA repository interfaces.
+2026-04-07 18:10:42.358
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 18:10:42.845
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 18:10:42.852
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:10:42.854
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 18:10:42.854
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 18:10:42.927
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 18:10:42.928
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 1038 ms
+2026-04-07 18:10:43.070
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 18:10:43.242
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 18:10:43.285
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 18:10:43.339
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 18:10:43.461
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 18:10:43.550
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 18:10:43.678
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 18:10:43.685
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:10:43.710
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 18:10:44.028
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:10:44.042
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 18:10:44.050
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.628 seconds (JVM running for 3.064)
+2026-04-07 18:10:50.548
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 18:10:50.548
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 18:10:50.549
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 1 ms
+2026-04-07 18:11:17.411
+                [http-nio-8089-exec-1]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 26797ms
+2026-04-07 18:11:17.411
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=3, username='user5'}, MyUser{id=6, username='user9'}, MyUser{id=9, username='user13'}, MyUser{id=1, username='user11'}, MyUser{id=4, username='user6'}, MyUser{id=7, username='user10'}, MyUser{id=10, username='user14'}, MyUser{id=2, username='user4'}, MyUser{id=5, username='user7'}, MyUser{id=8, username='user12'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:12:10.681
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:12:10.682
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 18:12:10.688
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 18:12:13.635
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1290756 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 18:12:13.637
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 18:12:13.637
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 18:12:14.020
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 18:12:14.032
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 4 ms. Found 0 JPA repository interfaces.
+2026-04-07 18:12:14.089
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 18:12:14.507
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 18:12:14.513
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:12:14.515
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 18:12:14.515
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 18:12:14.600
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 18:12:14.601
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 933 ms
+2026-04-07 18:12:14.716
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 18:12:14.842
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 18:12:14.874
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 18:12:14.903
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 18:12:15.018
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 18:12:15.107
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 18:12:15.219
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 18:12:15.226
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:12:15.251
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 18:12:15.536
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:12:15.550
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 18:12:15.557
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.268 seconds (JVM running for 2.634)
+2026-04-07 18:12:15.757
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 18:12:15.758
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 18:12:15.758
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 0 ms
+2026-04-07 18:12:15.840
+                [http-nio-8089-exec-1]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 13ms
+2026-04-07 18:12:15.841
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=3, username='user5'}, MyUser{id=6, username='user9'}, MyUser{id=9, username='user13'}, MyUser{id=1, username='user11'}, MyUser{id=4, username='user6'}, MyUser{id=7, username='user10'}, MyUser{id=10, username='user14'}, MyUser{id=2, username='user4'}, MyUser{id=5, username='user7'}, MyUser{id=8, username='user12'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:12:19.035
+                [http-nio-8089-exec-2]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 2ms
+2026-04-07 18:12:19.035
+                [http-nio-8089-exec-2]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=3, username='user5'}, MyUser{id=6, username='user9'}, MyUser{id=9, username='user13'}, MyUser{id=1, username='user11'}, MyUser{id=4, username='user6'}, MyUser{id=7, username='user10'}, MyUser{id=10, username='user14'}, MyUser{id=2, username='user4'}, MyUser{id=5, username='user7'}, MyUser{id=8, username='user12'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:12:37.433
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:12:37.433
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 18:12:37.437
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 18:13:04.326
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1291692 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 18:13:04.328
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 18:13:04.328
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 18:13:04.713
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 18:13:04.723
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 4 ms. Found 0 JPA repository interfaces.
+2026-04-07 18:13:04.791
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 18:13:05.281
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 18:13:05.287
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:13:05.289
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 18:13:05.289
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 18:13:05.359
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 18:13:05.359
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 995 ms
+2026-04-07 18:13:05.485
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 18:13:05.622
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 18:13:05.650
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 18:13:05.689
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 18:13:05.806
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 18:13:05.889
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 18:13:06.013
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 18:13:06.020
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:13:06.047
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 18:13:06.386
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:13:06.400
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 18:13:06.407
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.439 seconds (JVM running for 2.724)
+2026-04-07 18:13:08.263
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 18:13:08.263
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 18:13:08.264
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 1 ms
+2026-04-07 18:13:08.355
+                [http-nio-8089-exec-1]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 21ms
+2026-04-07 18:13:08.356
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=3, username='user5'}, MyUser{id=6, username='user9'}, MyUser{id=9, username='user13'}, MyUser{id=1, username='user11'}, MyUser{id=4, username='user6'}, MyUser{id=7, username='user10'}, MyUser{id=10, username='user14'}, MyUser{id=2, username='user4'}, MyUser{id=5, username='user7'}, MyUser{id=8, username='user12'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:22:12.809
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:22:12.811
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 18:22:12.816
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 18:22:28.289
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1292916 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 18:22:28.291
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 18:22:28.291
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 18:22:28.708
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 18:22:28.725
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 10 ms. Found 0 JPA repository interfaces.
+2026-04-07 18:22:28.785
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 18:22:29.263
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 18:22:29.268
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:22:29.270
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 18:22:29.270
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 18:22:29.339
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 18:22:29.339
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 1014 ms
+2026-04-07 18:22:29.460
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 18:22:29.590
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 18:22:29.622
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 18:22:29.663
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 18:22:29.777
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 18:22:29.883
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 18:22:30.036
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 18:22:30.043
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:22:30.065
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 18:22:30.386
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:22:30.402
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 18:22:30.409
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.496 seconds (JVM running for 2.825)
+2026-04-07 18:22:33.725
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 18:22:33.725
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 18:22:33.726
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 1 ms
+2026-04-07 18:22:33.813
+                [http-nio-8089-exec-1]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 19ms
+2026-04-07 18:22:33.813
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:23:08.411
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:23:08.412
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 18:23:08.416
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 18:23:11.629
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1291916 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 18:23:11.631
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 18:23:11.631
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 18:23:12.032
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 18:23:12.042
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 4 ms. Found 0 JPA repository interfaces.
+2026-04-07 18:23:12.101
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 18:23:12.521
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 18:23:12.527
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:23:12.528
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 18:23:12.528
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 18:23:12.599
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 18:23:12.600
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 938 ms
+2026-04-07 18:23:12.738
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 18:23:12.889
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 18:23:12.930
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 18:23:12.978
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 18:23:13.093
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 18:23:13.176
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 18:23:13.295
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 18:23:13.303
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:23:13.326
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 18:23:13.636
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:23:13.650
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 18:23:13.656
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.377 seconds (JVM running for 2.652)
+2026-04-07 18:23:16.912
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 18:23:16.912
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 18:23:16.913
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 1 ms
+2026-04-07 18:23:16.986
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:24:11.624
+                [MySQL-HikariCP housekeeper]
+                WARN 
+                com.zaxxer.hikari.pool.HikariPool
+                [traceId=]
+                - MySQL-HikariCP - Thread starvation or clock leap detected (housekeeper delta=58s634ms238µs100ns).
+2026-04-07 18:24:11.626
+                [http-nio-8089-exec-2]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:25:02.468
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:25:02.470
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 18:25:02.475
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 18:25:08.003
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1290960 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 18:25:08.005
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 18:25:08.005
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 18:25:08.402
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 18:25:08.414
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
+2026-04-07 18:25:08.477
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 18:25:08.912
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 18:25:08.918
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:25:08.920
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 18:25:08.920
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 18:25:08.990
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 18:25:08.990
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 952 ms
+2026-04-07 18:25:09.110
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 18:25:09.278
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 18:25:09.311
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 18:25:09.356
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 18:25:09.473
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 18:25:09.566
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 18:25:09.693
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 18:25:09.702
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:25:09.727
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 18:25:10.198
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:25:10.219
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 18:25:10.230
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.623 seconds (JVM running for 2.938)
+2026-04-07 18:25:10.293
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 18:25:10.293
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 18:25:10.293
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 0 ms
+2026-04-07 18:25:13.137
+                [http-nio-8089-exec-1]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 2751ms
+2026-04-07 18:25:13.137
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:25:33.693
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:25:33.694
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 18:25:33.697
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 18:25:36.668
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1293320 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 18:25:36.670
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 18:25:36.670
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 18:25:37.068
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 18:25:37.079
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 4 ms. Found 0 JPA repository interfaces.
+2026-04-07 18:25:37.137
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 18:25:37.627
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 18:25:37.634
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:25:37.636
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 18:25:37.636
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 18:25:37.718
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 18:25:37.718
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 1017 ms
+2026-04-07 18:25:37.880
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 18:25:38.014
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 18:25:38.048
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 18:25:38.076
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 18:25:38.190
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 18:25:38.285
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 18:25:38.410
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 18:25:38.417
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:25:38.440
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 18:25:38.912
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:25:38.937
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 18:25:38.947
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.631 seconds (JVM running for 2.918)
+2026-04-07 18:25:40.801
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 18:25:40.801
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 18:25:40.802
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 1 ms
+2026-04-07 18:25:40.869
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:26:20.234
+                [http-nio-8089-exec-3]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:26:24.626
+                [http-nio-8089-exec-2]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:26:26.533
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:26:26.534
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 18:26:26.538
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 18:26:28.405
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1293344 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 18:26:28.408
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 18:26:28.408
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 18:26:28.792
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 18:26:28.803
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 4 ms. Found 0 JPA repository interfaces.
+2026-04-07 18:26:28.863
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 18:26:29.288
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 18:26:29.294
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:26:29.295
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 18:26:29.295
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 18:26:29.355
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 18:26:29.355
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 916 ms
+2026-04-07 18:26:29.481
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 18:26:29.608
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 18:26:29.641
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 18:26:29.681
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 18:26:29.796
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 18:26:29.877
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 18:26:30.016
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 18:26:30.023
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:26:30.053
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 18:26:30.467
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:26:30.488
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 18:26:30.500
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.444 seconds (JVM running for 2.739)
+2026-04-07 18:26:32.979
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 18:26:32.980
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 18:26:32.980
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 0 ms
+2026-04-07 18:26:33.072
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:26:38.234
+                [http-nio-8089-exec-2]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:26:39.850
+                [http-nio-8089-exec-3]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:26:40.370
+                [http-nio-8089-exec-4]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:26:40.641
+                [http-nio-8089-exec-5]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:26:40.846
+                [http-nio-8089-exec-6]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:26:41.018
+                [http-nio-8089-exec-7]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:27:01.089
+                [http-nio-8089-exec-8]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:27:01.114
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:27:01.116
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 18:27:01.120
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
+2026-04-07 18:27:19.301
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Starting SpringBootDemoApplication using Java 17.0.17 on DESKTOP-3UCDMG1 with PID 1293332 (D:\code\java\aspect-demo\target\classes started by skgj in D:\code\java\aspect-demo)
+2026-04-07 18:27:19.303
+                [main]
+                DEBUG
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-04-07 18:27:19.304
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - No active profile set, falling back to 1 default profile: "default"
+2026-04-07 18:27:19.689
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-07 18:27:19.699
+                [main]
+                INFO 
+                o.s.d.r.config.RepositoryConfigurationDelegate
+                [traceId=]
+                - Finished Spring Data repository scanning in 4 ms. Found 0 JPA repository interfaces.
+2026-04-07 18:27:19.767
+                [main]
+                WARN 
+                org.mybatis.spring.mapper.ClassPathMapperScanner
+                [traceId=]
+                - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+2026-04-07 18:27:20.194
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat initialized with port(s): 8089 (http)
+2026-04-07 18:27:20.199
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Initializing ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:27:20.200
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardService
+                [traceId=]
+                - Starting service [Tomcat]
+2026-04-07 18:27:20.200
+                [main]
+                INFO 
+                org.apache.catalina.core.StandardEngine
+                [traceId=]
+                - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-04-07 18:27:20.268
+                [main]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring embedded WebApplicationContext
+2026-04-07 18:27:20.268
+                [main]
+                INFO 
+                o.s.b.w.s.c.ServletWebServerApplicationContext
+                [traceId=]
+                - Root WebApplicationContext: initialization completed in 934 ms
+2026-04-07 18:27:20.402
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Starting...
+2026-04-07 18:27:20.542
+                [main]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Start completed.
+2026-04-07 18:27:20.589
+                [main]
+                INFO 
+                org.hibernate.jpa.internal.util.LogHelper
+                [traceId=]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-07 18:27:20.637
+                [main]
+                INFO 
+                org.hibernate.Version
+                [traceId=]
+                - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-04-07 18:27:20.755
+                [main]
+                INFO 
+                org.hibernate.annotations.common.Version
+                [traceId=]
+                - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-04-07 18:27:20.835
+                [main]
+                INFO 
+                org.hibernate.dialect.Dialect
+                [traceId=]
+                - HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2026-04-07 18:27:20.955
+                [main]
+                INFO 
+                o.h.e.t.jta.platform.internal.JtaPlatformInitiator
+                [traceId=]
+                - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-04-07 18:27:20.961
+                [main]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:27:20.987
+                [main]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - ===== SplitWorkAspect 初始化完成 =====
+2026-04-07 18:27:21.395
+                [main]
+                INFO 
+                org.apache.coyote.http11.Http11NioProtocol
+                [traceId=]
+                - Starting ProtocolHandler ["http-nio-8089"]
+2026-04-07 18:27:21.414
+                [main]
+                INFO 
+                o.s.boot.web.embedded.tomcat.TomcatWebServer
+                [traceId=]
+                - Tomcat started on port(s): 8089 (http) with context path ''
+2026-04-07 18:27:21.424
+                [main]
+                INFO 
+                org.example.SpringBootDemoApplication
+                [traceId=]
+                - Started SpringBootDemoApplication in 2.463 seconds (JVM running for 2.741)
+2026-04-07 18:27:25.696
+                [http-nio-8089-exec-1]
+                INFO 
+                o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]
+                [traceId=]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-07 18:27:25.696
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Initializing Servlet 'dispatcherServlet'
+2026-04-07 18:27:25.697
+                [http-nio-8089-exec-1]
+                INFO 
+                org.springframework.web.servlet.DispatcherServlet
+                [traceId=]
+                - Completed initialization in 0 ms
+2026-04-07 18:27:28.985
+                [http-nio-8089-exec-1]
+                INFO 
+                org.example.smt.SplitWorkAspect
+                [traceId=]
+                - GetUserByIds #: 9ms
+2026-04-07 18:27:28.986
+                [http-nio-8089-exec-1]
+                DEBUG
+                org.example.controller.UserController
+                [traceId=]
+                - [MyUser{id=1, username='user11'}, MyUser{id=2, username='user4'}, MyUser{id=3, username='user5'}, MyUser{id=4, username='user6'}, MyUser{id=5, username='user7'}, MyUser{id=6, username='user9'}, MyUser{id=7, username='user10'}, MyUser{id=8, username='user12'}, MyUser{id=9, username='user13'}, MyUser{id=10, username='user14'}, MyUser{id=11, username='user15'}]
+2026-04-07 18:27:59.306
+                [SpringApplicationShutdownHook]
+                INFO 
+                o.s.orm.jpa.LocalContainerEntityManagerFactoryBean
+                [traceId=]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-07 18:27:59.307
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown initiated...
+2026-04-07 18:27:59.311
+                [SpringApplicationShutdownHook]
+                INFO 
+                com.zaxxer.hikari.HikariDataSource
+                [traceId=]
+                - MySQL-HikariCP - Shutdown completed.
